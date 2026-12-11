@@ -15,10 +15,10 @@
 <path d="M0 274 C220 190 360 330 580 242 S930 160 1200 226" fill="none" stroke="url(#line)" stroke-width="2" opacity=".8"/>
 <path d="M0 292 C220 208 360 348 580 260 S930 178 1200 244" fill="none" stroke="#22d3ee" stroke-opacity=".18"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-  <text x="76" y="92" fill="#a78bfa" font-size="18" letter-spacing="5">IT GRC / SECURITY GOVERNANCE / DATA</text>
+  <text x="76" y="92" fill="#a78bfa" font-size="18" letter-spacing="5">SOC / THREAT DETECTION / DEFENSIVE ANALYSIS</text>
   <text x="72" y="166" fill="#f8fafc" font-size="58" font-weight="700">H0riz0n_R0se.SOC</text>
-  <text x="78" y="210" fill="#c4b5fd" font-size="22">Building governed, risk-aware systems for safer digital spaces.</text>
-  <text x="78" y="300" fill="#67e8f9" font-size="16">[ governance ]  [ risk ]  [ controls ]  [ evidence ]</text>
+  <text x="78" y="210" fill="#c4b5fd" font-size="22">Investigating signals and building safer digital spaces.</text>
+  <text x="78" y="300" fill="#67e8f9" font-size="16">[ monitoring ]  [ detection ]  [ investigation ]  [ response ]</text>
 </g>
 <g transform="translate(1015 230)" stroke="#67e8f9" stroke-width="3" fill="none" opacity=".9">
  <path d="M0 0h82v62H0z"/><path d="M18 62v28h46V62M-10 90h102"/><path d="M16 20h50M16 34h34M16 48h42"/>

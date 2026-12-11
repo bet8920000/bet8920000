@@ -3,7 +3,7 @@
 <img src="./profile-banner.svg" alt="H0riz0n_R0se.SOC cyber security banner" width="100%" />
 
 # Hi, I'm Betany Torres Pineda
-### H0riz0n_R0se.SOC · IT GRC · Security Governance · Data Analysis
+### H0riz0n_R0se.SOC · Security Operations · Threat Detection · Defensive Analysis
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7F3FBF&center=true&vCenter=true&width=650&lines=Building+defensive+security+labs;Making+explainable+data+systems;Designing+clean+digital+experiences" alt="Typing animation" />
 
@@ -16,9 +16,9 @@
 
 ## <img src="./assets/shield.gif" width="28" alt="animated shield" /> About me
 
-I am interested in the space where technology, security and responsibility meet. I use my projects to explore IT governance, risk management, compliance, security controls and privacy in a practical, understandable way.
+I am building my path in cybersecurity with a focus on Security Operations, threat detection and defensive analysis. I use my projects to practice how alerts, logs and security evidence can be understood, investigated and documented in a clear way.
 
-I enjoy turning complex ideas into clear documentation, useful evidence and projects that people can actually review and understand. My work combines:
+I enjoy turning technical signals into useful findings, clear documentation and practical next steps. My work combines:
 
 - IT governance, risk and compliance (GRC)
 - Security controls, evidence and audit readiness
@@ -27,7 +27,7 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 - Synthetic data and privacy-first experimentation
 - Responsive frontend design with HTML, CSS and JavaScript
 
-> I build for authorized environments, use synthetic data whenever possible and keep human review at the center of important decisions.
+> I work only with authorized environments, use synthetic data whenever possible and keep human review at the center of security decisions.
 
 <div align="center">
 
@@ -47,27 +47,27 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 
 ---
 
-## <img src="./assets/search.gif" width="28" alt="animated search" /> Featured projects
+## <img src="./assets/search.gif" width="28" alt="animated search" /> SOC projects
 
-### <img src="./assets/shield.gif" width="22" alt="animated shield" /> SIEM Threat Detection Lab — Security Controls & Evidence
+### <img src="./assets/shield.gif" width="22" alt="animated shield" /> SIEM Threat Detection Lab — SOC Detection Lab
 
-A synthetic-telemetry laboratory for documenting security controls, evidence, risk review and defensive detection workflows.
+A hands-on SOC lab using synthetic telemetry to practice alert investigation, threat detection, log analysis and explainable security evidence.
 
-**Focus:** Security controls · Risk evidence · Wazuh · Splunk SPL · Python · MITRE ATT&CK
+**Focus:** SOC analysis · Wazuh · Splunk SPL · Python · MITRE ATT&CK · Incident evidence
 
 [View repository →](https://github.com/bet8920000/SIEM-Threat-Detection-Lab)
 
 ### 🔎 CFGI
 
-A technical system for analyzing fraud indicators over authorized, synthetic data and generating explainable cases for human review.
+A defensive analysis project that turns authorized synthetic events into explainable findings for investigation and human review.
 
-**Focus:** Python · PostgreSQL · SQL · Streamlit · Plotly · GitHub Actions
+**Focus:** Security data · Python · PostgreSQL · SQL · Streamlit · Plotly
 
 [View repository →](https://github.com/bet8920000/CFGI)
 
-### 💻 Lunero Jewelry
+### 💻 Lunero Jewelry — Frontend practice
 
-A responsive editorial e-commerce concept combining visual identity, catalog browsing and frontend interaction design.
+A frontend project that helped me practice clean interfaces, responsive design and user-facing web development alongside my security work.
 
 **Focus:** HTML5 · CSS3 · JavaScript · Responsive UI · GitHub Pages
 
@@ -107,7 +107,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## <img src="./assets/lock.gif" width="28" alt="animated lock" /> IT GRC principles
+## <img src="./assets/lock.gif" width="28" alt="animated lock" /> SOC principles
 
 - Synthetic data by default
 - No real credentials or sensitive personal data
@@ -140,7 +140,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 </div>
 
-## 🧩 Current IT GRC focus
+## 🧩 Current SOC focus
 
 - IT GRC control frameworks and evidence
 - Risk-based security and privacy analysis
@@ -159,7 +159,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <img src="./assets/laptop-cat.gif" width="180" alt="Animated cat using a laptop" />
 
-<sub>Still learning, still building, still auditing. 🔐</sub>
+<sub>Still learning, still investigating, still improving. 🛡️</sub>
 
 </div>
 
