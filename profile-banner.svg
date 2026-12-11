@@ -1,0 +1,25 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070815"/><stop offset="0.55" stop-color="#15102d"/><stop offset="1" stop-color="#080b1c"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7c3aed" stop-opacity="0"/><stop offset="0.5" stop-color="#c084fc"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#8b5cf6" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="358" rx="23" fill="url(#grid)" stroke="#8b5cf6" stroke-opacity=".55"/>
+<circle cx="1040" cy="82" r="150" fill="#7c3aed" opacity=".13" filter="url(#glow)"/>
+<circle cx="170" cy="300" r="170" fill="#06b6d4" opacity=".09" filter="url(#glow)"/>
+<path d="M0 274 C220 190 360 330 580 242 S930 160 1200 226" fill="none" stroke="url(#line)" stroke-width="2" opacity=".8"/>
+<path d="M0 292 C220 208 360 348 580 260 S930 178 1200 244" fill="none" stroke="#22d3ee" stroke-opacity=".18"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <text x="76" y="92" fill="#a78bfa" font-size="18" letter-spacing="5">IT GRC / SECURITY GOVERNANCE / DATA</text>
+  <text x="72" y="166" fill="#f8fafc" font-size="58" font-weight="700">H0riz0n_R0se.SOC</text>
+  <text x="78" y="210" fill="#c4b5fd" font-size="22">Building governed, risk-aware systems for safer digital spaces.</text>
+  <text x="78" y="300" fill="#67e8f9" font-size="16">[ governance ]  [ risk ]  [ controls ]  [ evidence ]</text>
+</g>
+<g transform="translate(1015 230)" stroke="#67e8f9" stroke-width="3" fill="none" opacity=".9">
+ <path d="M0 0h82v62H0z"/><path d="M18 62v28h46V62M-10 90h102"/><path d="M16 20h50M16 34h34M16 48h42"/>
+</g>
+</svg>

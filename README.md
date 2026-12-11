@@ -1,0 +1,122 @@
+<div align="center">
+
+<img src="./profile-banner.svg" alt="H0riz0n_R0se.SOC cyber security banner" width="100%" />
+
+# Hi, I'm Betany Torres Pineda
+### H0riz0n_R0se.SOC · IT GRC · Security Governance · Data Analysis
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7F3FBF&center=true&vCenter=true&width=650&lines=Building+defensive+security+labs;Making+explainable+data+systems;Designing+clean+digital+experiences" alt="Typing animation" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-bet8920000-181717?style=for-the-badge&logo=github)](https://github.com/bet8920000)
+[![Location](https://img.shields.io/badge/Costa%20Rica-006847?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/bet8920000)
+
+</div>
+
+---
+
+## About me
+
+I am interested in the space where technology, security and responsibility meet. I use my projects to explore IT governance, risk management, compliance, security controls and privacy in a practical, understandable way.
+
+I enjoy turning complex ideas into clear documentation, useful evidence and projects that people can actually review and understand. My work combines:
+
+- IT governance, risk and compliance (GRC)
+- Security controls, evidence and audit readiness
+- Python data processing and automation
+- PostgreSQL, SQL controls, privacy and auditability
+- Synthetic data and privacy-first experimentation
+- Responsive frontend design with HTML, CSS and JavaScript
+
+> I build for authorized environments, use synthetic data whenever possible and keep human review at the center of important decisions.
+
+---
+
+## Featured projects
+
+### SIEM Threat Detection Lab — Security Controls & Evidence
+
+A synthetic-telemetry laboratory for documenting security controls, evidence, risk review and defensive detection workflows.
+
+**Focus:** Security controls · Risk evidence · Wazuh · Splunk SPL · Python · MITRE ATT&CK
+
+[View repository →](https://github.com/bet8920000/SIEM-Threat-Detection-Lab)
+
+### CFGI
+
+A technical system for analyzing fraud indicators over authorized, synthetic data and generating explainable cases for human review.
+
+**Focus:** Python · PostgreSQL · SQL · Streamlit · Plotly · GitHub Actions
+
+[View repository →](https://github.com/bet8920000/CFGI)
+
+### Lunero Jewelry
+
+A responsive editorial e-commerce concept combining visual identity, catalog browsing and frontend interaction design.
+
+**Focus:** HTML5 · CSS3 · JavaScript · Responsive UI · GitHub Pages
+
+[View repository →](https://github.com/bet8920000/lunero-jewelry)
+
+---
+
+## Tech stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+</div>
+
+---
+
+## IT GRC principles
+
+- Synthetic data by default
+- No real credentials or sensitive personal data
+- Human review required for consequential decisions
+- Reproducible evidence and documented assumptions
+- Least privilege, auditability and reversible automation
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bet8920000&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bet8920000&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+
+</div>
+
+<div align="center">
+
+![GitHub contribution streak](https://streak-stats.demolab.com?user=bet8920000&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## Current IT GRC focus
+
+- IT GRC control frameworks and evidence
+- Risk-based security and privacy analysis
+- Reproducible labs with synthetic telemetry
+- Audit-ready documentation and portfolio projects
+
+---
+
+<div align="center">
+
+### Thanks for stopping by
+
+[Explore my repositories](https://github.com/bet8920000)
+
+</div>
