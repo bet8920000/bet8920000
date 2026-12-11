@@ -113,14 +113,14 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <div align="center">
 
-<img height="195" src="./assets/github-stats.svg" alt="GitHub activity statistics" />
-<img height="195" src="./assets/top-languages.svg" alt="Top programming languages" />
+<img height="195" src="./assets/github-stats.gif" alt="GitHub activity statistics" />
+<img height="195" src="./assets/top-languages.gif" alt="Top programming languages" />
 
 </div>
 
 <div align="center">
 
-![GitHub contribution streak](https://streak-stats.demolab.com?user=bet8920000&theme=tokyonight&hide_border=true)
+<img height="195" src="./assets/contribution-streak.gif" alt="Animated contribution streak" />
 
 </div>
 
