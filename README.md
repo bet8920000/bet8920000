@@ -33,6 +33,12 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 
 <img src="./assets/sparkle.gif" width="72" alt="sparkles" />
 
+<div align="center">
+
+<img src="./assets/linux-typing.gif" width="560" alt="Linux terminal typing animation" />
+
+</div>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Governance+%E2%80%A2+Risk+%E2%80%A2+Compliance;Controls+%E2%80%A2+Evidence+%E2%80%A2+Audit+Readiness;Security+with+clarity+and+purpose" alt="IT GRC animated focus" />
 
 <img src="./assets/sparkle.gif" width="72" alt="sparkles" />
@@ -113,6 +119,13 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 </div>
 
 ---
+
+<div align="center">
+
+<img src="./assets/bubu-cyber.gif" width="220" alt="Cute cyber bear at a computer" />
+<img src="./assets/loading-purple-hearts.gif" width="300" alt="Loading animation with purple hearts" />
+
+</div>
 
 ## 🧩 Current IT GRC focus
 
