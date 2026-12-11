@@ -94,6 +94,12 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge&logo=internet-explorer&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)
+![HTTP/HTTPS](https://img.shields.io/badge/HTTP%2FHTTPS-0891B2?style=for-the-badge&logo= letsencrypt&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Firewalls](https://img.shields.io/badge/Firewalls-B91C1C?style=for-the-badge&logo=fortinet&logoColor=white)
 
 </div>
 
