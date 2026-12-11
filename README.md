@@ -120,13 +120,6 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-<div align="center">
-
-<img src="./assets/bubu-cyber.gif" width="220" alt="Cute cyber bear at a computer" />
-<img src="./assets/loading-purple-hearts.gif" width="300" alt="Loading animation with purple hearts" />
-
-</div>
-
 ## 🧩 Current IT GRC focus
 
 - IT GRC control frameworks and evidence
