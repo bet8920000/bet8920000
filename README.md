@@ -135,4 +135,12 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 [Explore my repositories](https://github.com/bet8920000)
 
+<div align="center">
+
+<img src="./assets/laptop-cat.gif" width="180" alt="Animated cat using a laptop" />
+
+<sub>Still learning, still building, still auditing. 🔐</sub>
+
+</div>
+
 </div>
