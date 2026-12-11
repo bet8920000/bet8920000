@@ -31,7 +31,11 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 
 <div align="center">
 
+<img src="./assets/sparkle.gif" width="72" alt="sparkles" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Governance+%E2%80%A2+Risk+%E2%80%A2+Compliance;Controls+%E2%80%A2+Evidence+%E2%80%A2+Audit+Readiness;Security+with+clarity+and+purpose" alt="IT GRC animated focus" />
+
+<img src="./assets/sparkle.gif" width="72" alt="sparkles" />
 
 </div>
 
