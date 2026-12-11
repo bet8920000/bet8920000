@@ -25,7 +25,7 @@ I enjoy turning technical signals into useful findings, clear documentation and 
 - Wazuh rules and Splunk searches
 - Python automation and security data processing
 - Incident documentation and evidence handling
-- IT GRC principles that support accountable security operations
+- Security governance principles that support accountable security operations
 
 > I work only with authorized environments, use synthetic data whenever possible and keep human review at the center of security decisions.
 
