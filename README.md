@@ -14,7 +14,7 @@
 
 ---
 
-## About me
+## 🛡️ About me
 
 I am interested in the space where technology, security and responsibility meet. I use my projects to explore IT governance, risk management, compliance, security controls and privacy in a practical, understandable way.
 
@@ -29,11 +29,17 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 
 > I build for authorized environments, use synthetic data whenever possible and keep human review at the center of important decisions.
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Governance+%E2%80%A2+Risk+%E2%80%A2+Compliance;Controls+%E2%80%A2+Evidence+%E2%80%A2+Audit+Readiness;Security+with+clarity+and+purpose" alt="IT GRC animated focus" />
+
+</div>
+
 ---
 
-## Featured projects
+## 🚀 Featured projects
 
-### SIEM Threat Detection Lab — Security Controls & Evidence
+### 🛡️ SIEM Threat Detection Lab — Security Controls & Evidence
 
 A synthetic-telemetry laboratory for documenting security controls, evidence, risk review and defensive detection workflows.
 
@@ -41,7 +47,7 @@ A synthetic-telemetry laboratory for documenting security controls, evidence, ri
 
 [View repository →](https://github.com/bet8920000/SIEM-Threat-Detection-Lab)
 
-### CFGI
+### 🔎 CFGI
 
 A technical system for analyzing fraud indicators over authorized, synthetic data and generating explainable cases for human review.
 
@@ -49,7 +55,7 @@ A technical system for analyzing fraud indicators over authorized, synthetic dat
 
 [View repository →](https://github.com/bet8920000/CFGI)
 
-### Lunero Jewelry
+### 💻 Lunero Jewelry
 
 A responsive editorial e-commerce concept combining visual identity, catalog browsing and frontend interaction design.
 
@@ -59,7 +65,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## Tech stack
+## ⚙️ Tech stack
 
 <div align="center">
 
@@ -77,7 +83,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## IT GRC principles
+## 🔐 IT GRC principles
 
 - Synthetic data by default
 - No real credentials or sensitive personal data
@@ -87,7 +93,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
@@ -104,7 +110,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## Current IT GRC focus
+## 🧩 Current IT GRC focus
 
 - IT GRC control frameworks and evidence
 - Risk-based security and privacy analysis
@@ -115,7 +121,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <div align="center">
 
-### Thanks for stopping by
+### 🔒 Thanks for stopping by
 
 [Explore my repositories](https://github.com/bet8920000)
 
