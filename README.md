@@ -75,6 +75,12 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
+<div align="center">
+
+<img src="./assets/observer-divider.gif" width="413" alt="Futuristic sci-fi animated divider" />
+
+</div>
+
 ## <img src="./assets/gear.gif" width="28" alt="animated gear" /> Tech stack
 
 <div align="center">
