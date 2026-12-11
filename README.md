@@ -100,6 +100,12 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 ![Firewalls](https://img.shields.io/badge/Firewalls-B91C1C?style=for-the-badge&logo=fortinet&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-5B21B6?style=for-the-badge&logo=wazuh&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=black)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
+![AWS IAM](https://img.shields.io/badge/AWS%20IAM-DD344C?style=for-the-badge&logo=amazon-iam&logoColor=white)
+![Amazon CloudWatch](https://img.shields.io/badge/CloudWatch-8C4FFF?style=for-the-badge&logo=amazon-cloudwatch&logoColor=white)
 
 </div>
 
