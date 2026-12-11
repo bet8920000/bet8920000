@@ -20,12 +20,12 @@ I am building my path in cybersecurity with a focus on Security Operations, thre
 
 I enjoy turning technical signals into useful findings, clear documentation and practical next steps. My work combines:
 
-- IT governance, risk and compliance (GRC)
-- Security controls, evidence and audit readiness
-- Python data processing and automation
-- PostgreSQL, SQL controls, privacy and auditability
-- Synthetic data and privacy-first experimentation
-- Responsive frontend design with HTML, CSS and JavaScript
+- SOC monitoring and alert triage
+- Threat detection and log analysis
+- Wazuh rules and Splunk searches
+- Python automation and security data processing
+- Incident documentation and evidence handling
+- IT GRC principles that support accountable security operations
 
 > I work only with authorized environments, use synthetic data whenever possible and keep human review at the center of security decisions.
 
@@ -39,7 +39,7 @@ I enjoy turning technical signals into useful findings, clear documentation and 
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Governance+%E2%80%A2+Risk+%E2%80%A2+Compliance;Controls+%E2%80%A2+Evidence+%E2%80%A2+Audit+Readiness;Security+with+clarity+and+purpose" alt="IT GRC animated focus" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=SOC+monitoring+%E2%80%A2+Threat+detection;Logs+%E2%80%A2+Alerts+%E2%80%A2+Investigation;Security+with+clarity+and+purpose" alt="SOC animated focus" />
 
 <img src="./assets/sparkle.gif" width="72" alt="sparkles" />
 
@@ -109,11 +109,11 @@ A frontend project that helped me practice clean interfaces, responsive design a
 
 ## <img src="./assets/lock.gif" width="28" alt="animated lock" /> SOC principles
 
-- Synthetic data by default
+- Authorized environments and synthetic data by default
 - No real credentials or sensitive personal data
-- Human review required for consequential decisions
-- Reproducible evidence and documented assumptions
-- Least privilege, auditability and reversible automation
+- Validate alerts before treating them as incidents
+- Preserve evidence and document assumptions
+- Escalate carefully and avoid unnecessary automated actions
 
 ---
 
@@ -142,10 +142,10 @@ A frontend project that helped me practice clean interfaces, responsive design a
 
 ## 🧩 Current SOC focus
 
-- IT GRC control frameworks and evidence
-- Risk-based security and privacy analysis
-- Reproducible labs with synthetic telemetry
-- Audit-ready documentation and portfolio projects
+- Alert triage and investigation workflows
+- Detection rules, logs and security telemetry
+- Incident timelines and explainable findings
+- Reproducible SOC labs and defensive documentation
 
 ---
 
