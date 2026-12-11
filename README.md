@@ -113,8 +113,8 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bet8920000&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bet8920000&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
+<img height="195" src="./assets/github-stats.svg" alt="GitHub activity statistics" />
+<img height="195" src="./assets/top-languages.svg" alt="Top programming languages" />
 
 </div>
 
