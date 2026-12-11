@@ -122,9 +122,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <div align="center">
 
-### TODOS AQUÍ ABAJO VAN A MORIR
-
-<img src="./assets/red-queen.gif" width="500" alt="Red Queen animated GIF" />
+<img src="./assets/red-queen.gif" width="500" alt="Red Queen GIF with Spanish caption" />
 
 </div>
 
