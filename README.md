@@ -122,7 +122,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 <div align="center">
 
-<img src="./assets/red-queen.gif" width="500" alt="Red Queen GIF with Spanish caption" />
+<img src="./assets/red-queen-spanish.gif" width="500" alt="Red Queen GIF with Spanish caption" />
 
 </div>
 
