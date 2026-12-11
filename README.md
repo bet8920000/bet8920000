@@ -14,7 +14,7 @@
 
 ---
 
-## 🛡️ About me
+## <img src="./assets/shield.gif" width="28" alt="animated shield" /> About me
 
 I am interested in the space where technology, security and responsibility meet. I use my projects to explore IT governance, risk management, compliance, security controls and privacy in a practical, understandable way.
 
@@ -37,9 +37,9 @@ I enjoy turning complex ideas into clear documentation, useful evidence and proj
 
 ---
 
-## 🚀 Featured projects
+## <img src="./assets/search.gif" width="28" alt="animated search" /> Featured projects
 
-### 🛡️ SIEM Threat Detection Lab — Security Controls & Evidence
+### <img src="./assets/shield.gif" width="22" alt="animated shield" /> SIEM Threat Detection Lab — Security Controls & Evidence
 
 A synthetic-telemetry laboratory for documenting security controls, evidence, risk review and defensive detection workflows.
 
@@ -65,7 +65,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## ⚙️ Tech stack
+## <img src="./assets/gear.gif" width="28" alt="animated gear" /> Tech stack
 
 <div align="center">
 
@@ -83,7 +83,7 @@ A responsive editorial e-commerce concept combining visual identity, catalog bro
 
 ---
 
-## 🔐 IT GRC principles
+## <img src="./assets/lock.gif" width="28" alt="animated lock" /> IT GRC principles
 
 - Synthetic data by default
 - No real credentials or sensitive personal data
